@@ -100,6 +100,6 @@ docs/                       documentação (MQTT, conectividade) e imagens dos d
 
 ## Links
 
-- Vídeo de apresentação: https://www.youtube.com/watch?v=K-wyigap5oY
+- Vídeo de apresentação: https://youtu.be/IhSzhR7q4nA
 - Wokwi Dispositivo 1 (sala 1): https://wokwi.com/projects/481053124865694721
 - Wokwi Dispositivo 2 (sala 2): https://wokwi.com/projects/482209375235890177
